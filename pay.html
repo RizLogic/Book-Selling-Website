@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UFT-8">
+        <meta name="viewport" content="width=device-width, initial-scale= 1.0">
+        <title>My Bookshop - Payment</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <header>
+            <h1>My Bookshop</h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index-html">Home</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="payment-container">
+            <h2>Payment Options</h2>
+            <div class="payment-box">
+                <h3>Debit/ Credit Card</h3>
+
+                <form id="paymentForm">
+                    <div class="form-group">
+                        <label for="cardNumber">Card cardNumber</label>
+                        <input type="text" id="cardNumber" required placeholder="Enter 16-digit Mastercard">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="expMonth">Expiration Month</label>
+                            <select id="expMonth" required>
+                                <option value="">Month</option>
+                                <option value="01">01</option>
+                                <option value="02">02</option>
+                                <option value="03">03</option>
+                                <option value="04">04</option>
+                                <option value="05">05</option>
+                                <option value="06">06</option>
+                                <option value="07">07</option>
+                                <option value="08">08</option>
+                                <option value="09">09</option>
+                                <option value="10">10</option>
+                                <option value="11">11</option>
+                                <option value="12">12</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="expYear">Expiration Year</label>
+                            <select id="expYear" required>
+                                <option value="">Year</option>
+                                <option value="2026">2026</option>
+                                <option value="2027">2027</option>
+                                <option value="2028">2028</option>
+                                <option value="2029">2029</option>
+                                <option value="20230">2030</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cvvCode">Security Code</label>
+                        <input type="text" id="cvvCode" required placeholder="3 or 4 digits"
+                        <small>(3-4 digit code normally on the back of your card)</small>
+                    </div>
+
+                    <div id="errorMessage" class="error-msg"></div>
+
+                    <button type="submit" class="continue-btn">Continue</button>
+                </form>
+            </div>
+        </main>
+
+        <script src="js/payment.js"></script>
+    </body>
+</html>

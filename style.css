@@ -1,0 +1,177 @@
+/* Base styles and typography */
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    border-top-left-radius: 20px;
+    background-color: #f9f9f9;
+    zoom: 140%;
+}
+
+header{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Navigation layout */
+.nav-links {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 150px;
+}
+
+.nav-links a {
+    display: inline-block;
+    padding: 10px 20px;
+    border: 1px solid #333;
+    text-decoration: none;
+    color: #333;
+}
+
+/* Two-column layout within each book card */
+.book-card {
+    display: flex;
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 15px;
+    gap: 15px;
+}
+
+.book-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.pay-btn {
+    display: inline-block;
+    align-self: flex-start;
+    padding: 8px 16px;
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+
+/* Smartphone responsive view (1 column) */
+@media (max-width: 768px){
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+    }
+    .book-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Payment Page Layout */
+.payment-container {
+    max-width: 500px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 30px;
+    border: 1px solid #ddd;
+}
+
+.payment-box h2, .payment-box h3 {
+    margin-top: 0;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input, .form-group select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+.continue-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.continue-btn:hover {
+    background-color: #218838;
+}
+
+.error-msg {
+    color: #dc3545;
+    margin-bottom: 15px;
+    font-weight: bold
+}
+
+/* Update these specific sections in your style.css file */
+
+/* 1. Base Desktop Grid (No !important) */
+.book-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Two equal columns on desktop */
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Ensure all book cards have an identical, fixed layout height */
+.book-card {
+    display: flex;
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 9px;
+    gap: 15px;
+    height: 200px; /* Forces equal card heights on desktop */
+    box-sizing: border-box;
+}
+
+/* Constrain cover layouts so different sized external image files don't break cards */
+.book-cover {
+    flex: 0 0 120px; /* Lock cover container width precisely */
+    height: 100%;
+}
+
+.book-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Uniformly crops any loaded placeholder images cleanly */
+    display: block;
+}
+
+/* 2. Smartphone Responsive View (Placed at the very bottom) */
+@media (max-width: 768px) {
+    .book-container {
+        grid-template-columns: 1fr; /* Reverts cleanly back to 1 column */
+    }
+    .book-card {
+        height: auto; /* Relaxes height restriction for tight screens */
+        flex-direction: column;
+    }
+}
+

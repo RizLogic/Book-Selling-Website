@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UFT-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Bookshop - Success</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <header>
+            <h1>My Bookshop</h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a htef="#">About Us</a></li>
+                    <li><a htef="#">Contact Us</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="payment-container" style="text-align: center;">
+            <h2 style="color: #28a745;">Payment Successful</h2>
+            <p>Thank you for your purchase. your order has been processed.</p>
+
+            <div style="margin: 20px 0; padding: 15px; background: #e8f5e9; border: 1px solid #c8e6c9;">
+                <strong>card Used:</strong>strong> <span id="maskedCard">**** **** **** ****</span></strong>
+            </div>
+
+            <a href="index.html" class="nav-btn">Home</a>
+        </main>
+
+        <script>
+            // Retrieve and display the masked card number from session storage
+            document.getElementById('maskedCard').textContent = sessionStorage.getItem('maskedCardNumber') || '**** **** **** ****';
+        </script>
+    </body>
+</html>
